@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:baselineAligned="false"
+    android:padding="16dp">
+
+    <!-- बाएं तरफ: सुडौल कैलेंडर सब-कार्ड (iOS स्टाइल) -->
+    <LinearLayout
+        android:layout_width="92dp"
+        android:layout_height="match_parent"
+        android:background="@drawable/calendar_tile_bg"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="6dp">
+
+        <!-- रेड हेडर: महीना -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="22dp"
+            android:background="@drawable/calendar_header_bg"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingHorizontal="4dp">
+            
+            <TextView
+                android:id="@+id/tv_cal_month"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DECEMBER"
+                android:textColor="#FFFFFF"
+                android:textSize="9sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"
+                android:fontFamily="sans-serif-medium" />
+        </LinearLayout>
+
+        <!-- तारीख (31) -->
+        <TextView
+            android:id="@+id/tv_cal_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="31"
+            android:textColor="#FFFFFF"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-condensed"
+            android:includeFontPadding="false"
+            android:layout_marginTop="2dp" />
+
+        <!-- दिन (THURSDAY) -->
+        <TextView
+            android:id="@+id/tv_cal_day"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="THURSDAY"
+            android:textColor="#FFFFFF"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.05"
+            android:includeFontPadding="false" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- साल और TODAY -->
+        <TextView
+            android:id="@+id/tv_cal_today"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2026 • TODAY"
+            android:textColor="#9CA3AF"
+            android:textSize="8sp"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="2dp" />
+    </LinearLayout>
+
+    <!-- दायां तरफ: NEET काउंटडाउन और रेड प्रोग्रेस बार -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+        android:layout_marginStart="14dp">
+
+        <!-- NEET 2027 & COUNTDOWN -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- मेडिकल स्टेथॉस्कोप आइकन (सिंबल) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚕️"
+                android:textColor="#FBBF24"
+                android:textSize="14sp"
+                android:layout_marginEnd="5dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEET 2027"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:background="#26212D"
+                android:text="COUNTDOWN"
+                android:textColor="#9CA3AF"
+                android:textSize="7sp"
+                android:textStyle="bold"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="1.5dp"
+                android:fontFamily="sans-serif-medium" />
+        </LinearLayout>
+
+        <!-- बड़ा नंबर '122' -->
+        <TextView
+            android:id="@+id/tv_days"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="122"
+            android:textColor="#FFFFFF"
+            android:textSize="44sp"
+            android:fontFamily="sans-serif-condensed"
+            android:textStyle="bold"
+            android:includeFontPadding="false"
+            android:layout_marginTop="-2dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DAYS REMAINING"
+            android:textColor="#9CA3AF"
+            android:textSize="9sp"
+            android:letterSpacing="0.10"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginTop="-4dp" />
+
+        <!-- 4 Months • 2 Days -->
+        <TextView
+            android:id="@+id/tv_month_days"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4 Months • 2 Days"
+            android:textColor="#E2E8F0"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginTop="5dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Remaining out of 365 days (until 02 May 2027)"
+            android:textColor="#9CA3AF"
+            android:textSize="8sp"
+            android:fontFamily="sans-serif"
+            android:layout_marginTop="1dp" />
+
+        <!-- रेड वॉल्यूम प्रोग्रेस बार सेक्शन -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="6dp">
+
+            <!-- प्रोग्रेस बार के ऊपर के नंबर्स (0, 122 OF 365, 365) -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:text="0"
+                    android:textColor="#6B7280"
+                    android:textSize="8sp" />
+                <TextView
+                    android:id="@+id/tv_progress_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:text="122 OF 365 DAYS REMAINING"
+                    android:textColor="#9CA3AF"
+                    android:textSize="7.5sp"
+                    android:fontFamily="sans-serif-medium" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:text="365"
+                    android:textColor="#6B7280"
+                    android:textSize="8sp" />
+            </RelativeLayout>
+
+            <!-- लाल प्रोग्रेस बार -->
+            <ProgressBar
+                android:id="@+id/pb_red"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="5dp"
+                android:layout_marginTop="2dp"
+                android:max="365"
+                android:progress="122"
+                android:progressDrawable="@drawable/red_progress_bar" />
+        </LinearLayout>
+
+        <!-- सबसे नीचे: '122 दिन' और TARGET डेट -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp">
+            
+            <TextView
+                android:id="@+id/tv_hindi_days"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:text="122 दिन"
+                android:textColor="#E2E8F0"
+                android:textSize="9.5sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium" />
+
+            <TextView
+                android:id="@+id/tv_target"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:text="🎯 TARGET: 02-05-2027 (2 MAY 2027)"
+                android:textColor="#9CA3AF"
+                android:textSize="8.5sp"
+                android:fontFamily="sans-serif-medium" />
+        </RelativeLayout>
+
+    </LinearLayout>
+</LinearLayout>
